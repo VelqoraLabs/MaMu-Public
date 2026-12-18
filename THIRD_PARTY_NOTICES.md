@@ -1,0 +1,2 @@
+# Third-party components
+This source edition uses Python and Tcl/Tk; optional package dependencies are Mutagen (GPL-2.0-or-later) and Pillow (HPND). PyInstaller is a build tool. FFmpeg may be installed separately for additional audio formats; no FFmpeg or music is distributed with this source repository. Third-party components retain their own licenses. The MIT license applies to the original MaMu source code, not to those dependencies. Review each dependency's terms before distributing bundled executables.
